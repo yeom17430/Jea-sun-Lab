@@ -17,6 +17,7 @@
 }
 
 html {
+  scroll-padding-top: 94px;
   scroll-behavior: smooth;
 }
 
@@ -50,11 +51,13 @@ img {
   left: 0;
   display: flex;
   align-items: center;
+  justify-content: space-between;
   gap: 24px;
   min-height: 68px;
   padding: 0 5vw;
-  background: linear-gradient(180deg, rgba(8, 26, 37, 0.38), rgba(8, 26, 37, 0));
-  border-bottom: 0;
+  background: rgba(8, 26, 37, 0.88);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(18px);
 }
 
 .brand {
@@ -67,20 +70,14 @@ img {
 .nav-links {
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-end;
   flex-wrap: wrap;
   gap: 10px;
-  width: min(820px, 100%);
-  margin: 22px auto 0;
-  padding: 14px;
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  border-radius: var(--radius);
-  background: rgba(255, 255, 255, 0.12);
+  margin: 0;
+  padding: 0;
   color: rgba(255, 255, 255, 0.82);
   font-size: 0.9rem;
   font-weight: 700;
-  backdrop-filter: blur(18px);
-  box-shadow: 0 18px 45px rgba(8, 26, 37, 0.18);
 }
 
 .nav-links a {
@@ -253,7 +250,7 @@ h1 {
 }
 
 .page-grid {
-  display: none;
+  display: grid;
   grid-template-columns: 300px minmax(0, 1fr);
   gap: 36px;
   width: min(1120px, 90vw);
@@ -271,7 +268,6 @@ h1 {
 .timeline-card,
 .project-card,
 .skill-groups article,
-.contact-card,
 .interest-grid article {
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -326,9 +322,11 @@ h1 {
 
 .content-flow {
   display: grid;
+  gap: 76px;
 }
 
 .section {
+  scroll-margin-top: 94px;
   animation: sectionFade 180ms ease-out;
 }
 
@@ -370,6 +368,38 @@ h1 {
 
 .prose-card p + p {
   margin-top: 16px;
+}
+
+.detail-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  margin-top: 18px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--navy);
+  color: #ffffff;
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.detail-button:hover {
+  background: var(--teal);
+}
+
+.detail-button-light {
+  border-color: rgba(255, 255, 255, 0.36);
+  background: #ffffff;
+  color: var(--navy);
+}
+
+.detail-button-light:hover {
+  background: #a9dadd;
+  color: var(--navy);
 }
 
 .interest-grid,
@@ -438,30 +468,83 @@ ul {
   white-space: nowrap;
 }
 
-.contact-card {
-  padding: 30px;
+.site-footer {
   background: var(--navy);
   color: #ffffff;
 }
 
-.contact-card p {
-  margin: 0 0 18px;
+.footer-inner {
+  display: grid;
+  gap: 30px;
+  width: min(1120px, 90vw);
+  margin: 0 auto;
+  padding: 52px 0 46px;
+}
+
+.site-footer h2 {
+  margin: 0;
+  font-size: clamp(1.45rem, 3vw, 2.15rem);
+  line-height: 1.2;
+}
+
+.site-footer p {
+  max-width: 640px;
+  margin: 14px 0 0;
   color: rgba(255, 255, 255, 0.8);
 }
 
-.contact-card a {
-  display: block;
-  width: fit-content;
-  color: #ffffff;
-  font-size: 1.12rem;
-  font-weight: 800;
+.footer-heading {
+  max-width: 720px;
 }
 
-.contact-card span {
-  display: block;
+.site-footer .eyebrow {
+  color: #87d7da;
+}
+
+.footer-contact-grid {
+  display: grid;
+  grid-template-columns: 4fr 4fr 2fr;
+  gap: 1px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.footer-contact-grid article {
+  display: grid;
+  align-content: center;
+  min-height: 104px;
+  padding: 22px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.footer-contact-grid span {
+  color: #87d7da;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.footer-contact-grid a,
+.footer-contact-grid strong {
+  margin-top: 7px;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.footer-contact-grid .detail-button {
+  width: fit-content;
   margin-top: 8px;
-  color: #a9dadd;
-  font-weight: 700;
+}
+
+.footer-profile-cell {
+  justify-items: center;
+  text-align: center;
 }
 
 .section-modal {
@@ -528,6 +611,28 @@ ul {
   color: var(--teal);
 }
 
+.modal-detail {
+  display: grid;
+  gap: 18px;
+}
+
+.modal-detail h2 {
+  margin: 0;
+  padding-right: 92px;
+  color: var(--navy);
+  font-size: clamp(1.45rem, 3vw, 2.2rem);
+  line-height: 1.2;
+}
+
+.modal-detail p {
+  margin: 0;
+  color: #2d3c49;
+}
+
+.modal-detail ul {
+  margin-top: 0;
+}
+
 @keyframes modalIn {
   from {
     opacity: 0;
@@ -542,12 +647,21 @@ ul {
 
 /* EXAMPLE: Keep this comment so the reference portfolio marker is easy to Find. */
 @media (max-width: 900px) {
+  html {
+    scroll-padding-top: 136px;
+  }
+
   .site-header {
-    min-height: 58px;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+    min-height: auto;
+    padding-top: 12px;
+    padding-bottom: 12px;
   }
 
   .nav-links {
-    justify-content: center;
+    justify-content: flex-start;
     gap: 8px;
   }
 
@@ -556,7 +670,7 @@ ul {
   }
 
   .hero-content {
-    padding: 88px 0 46px;
+    padding: 132px 0 46px;
   }
 
   .profile-strip,
@@ -579,6 +693,10 @@ ul {
 }
 
 @media (max-width: 640px) {
+  html {
+    scroll-padding-top: 150px;
+  }
+
   h1 {
     font-size: clamp(1.7rem, 8.3vw, 2.2rem);
   }
@@ -588,7 +706,7 @@ ul {
   }
 
   .hero-content {
-    padding: 82px 0 36px;
+    padding: 142px 0 36px;
   }
 
   .hero-overlay {
@@ -617,9 +735,16 @@ ul {
   .timeline-card,
   .project-card,
   .skill-groups article,
-  .contact-card,
   .interest-grid article {
     padding: 20px;
+  }
+
+  .footer-inner {
+    padding: 38px 0;
+  }
+
+  .footer-contact-grid {
+    grid-template-columns: 1fr;
   }
 
   .interest-grid,

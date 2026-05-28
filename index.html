@@ -20,6 +20,15 @@
     <!-- EXAMPLE: Reference portfolio style marker for easy Find search. -->
     <header class="site-header" aria-label="Primary navigation">
       <a class="brand" href="./index.html">Yeom Jaesun</a>
+      <nav class="nav-links" aria-label="Portfolio sections">
+        <a class="is-active" href="#about" data-section-target="about">Intro</a>
+        <a href="#research" data-section-target="research">Research</a>
+        <a href="#education" data-section-target="education">Education</a>
+        <a href="#experience" data-section-target="experience">Experience</a>
+        <a href="#projects" data-section-target="projects">Projects</a>
+        <a href="#skills" data-section-target="skills">Skills</a>
+        <a href="#contact" data-section-target="contact">Contact</a>
+      </nav>
     </header>
 
     <main id="top">
@@ -45,15 +54,6 @@
             <span>Hi, I am Jaesun, an aspiring AI researcher focused on Medical AI and AI Security.</span>
             <strong>Choose a topic below to learn more.</strong>
           </div>
-          <nav class="nav-links" aria-label="Portfolio sections">
-            <a class="is-active" href="#about" data-section-target="about">Intro</a>
-            <a href="#research" data-section-target="research">Research</a>
-            <a href="#education" data-section-target="education">Education</a>
-            <a href="#experience" data-section-target="experience">Experience</a>
-            <a href="#projects" data-section-target="projects">Projects</a>
-            <a href="#skills" data-section-target="skills">Skills</a>
-            <a href="#contact" data-section-target="contact">Contact</a>
-          </nav>
         </div>
       </section>
 
@@ -119,10 +119,11 @@
                 구현을 넘어 모델의 판단 근거와 한계를 해석할 수 있는 연구자로
                 성장하는 것을 지향합니다.
               </p>
+              <button class="detail-button" type="button" data-detail="about">상세 보기</button>
             </div>
           </section>
 
-          <section id="research" class="section" aria-labelledby="research-title" hidden>
+          <section id="research" class="section" aria-labelledby="research-title">
             <div class="section-heading">
               <p class="eyebrow">Research Interests</p>
               <h2 id="research-title">관심 연구 주제</h2>
@@ -131,23 +132,27 @@
               <article>
                 <h3>Medical AI</h3>
                 <p>골격 및 근육 관련 데이터를 활용한 인체 구조 분석</p>
+                <button class="detail-button" type="button" data-detail="medical-ai">상세 보기</button>
               </article>
               <article>
                 <h3>Security AI</h3>
                 <p>악성 문서 탐지와 보안 위협 판단 자동화</p>
+                <button class="detail-button" type="button" data-detail="security-ai">상세 보기</button>
               </article>
               <article>
                 <h3>Data Analysis</h3>
                 <p>머신러닝 기반 데이터 분석과 예측 모델 평가</p>
+                <button class="detail-button" type="button" data-detail="data-analysis">상세 보기</button>
               </article>
               <article>
                 <h3>Explainable AI</h3>
                 <p>예측 결과와 함께 판단 근거를 제시하는 AI 모델</p>
+                <button class="detail-button" type="button" data-detail="explainable-ai">상세 보기</button>
               </article>
             </div>
           </section>
 
-          <section id="education" class="section" aria-labelledby="education-title" hidden>
+          <section id="education" class="section" aria-labelledby="education-title">
             <div class="section-heading">
               <p class="eyebrow">Education</p>
               <h2 id="education-title">학력</h2>
@@ -161,11 +166,12 @@
                   <li>GPA: 4.097 / 4.5</li>
                   <li>Relevant Focus: Machine Learning, Data Structures, AI Modeling</li>
                 </ul>
+                <button class="detail-button" type="button" data-detail="education">상세 보기</button>
               </div>
             </article>
           </section>
 
-          <section id="experience" class="section" aria-labelledby="experience-title" hidden>
+          <section id="experience" class="section" aria-labelledby="experience-title">
             <div class="section-heading">
               <p class="eyebrow">Experience</p>
               <h2 id="experience-title">연구 및 활동 경험</h2>
@@ -179,6 +185,7 @@
                     조선대학교 인공지능공학과 Sensor Fusion AI 연구실 학부
                     연구생으로 참여하며 AI 연구 환경과 실험 과정을 경험했습니다.
                   </p>
+                  <button class="detail-button" type="button" data-detail="lab">상세 보기</button>
                 </div>
               </article>
               <article class="timeline-card">
@@ -189,6 +196,7 @@
                     EfficientNet-B0 기반 이미지 분류 모델을 사용해 해외 AI
                     경진대회에 참여했습니다.
                   </p>
+                  <button class="detail-button" type="button" data-detail="competition">상세 보기</button>
                 </div>
               </article>
               <article class="timeline-card">
@@ -199,12 +207,13 @@
                     전남고등학교 후배들을 대상으로 AI·소프트웨어 분야 진로
                     탐색 강연을 진행했습니다.
                   </p>
+                  <button class="detail-button" type="button" data-detail="lecture">상세 보기</button>
                 </div>
               </article>
             </div>
           </section>
 
-          <section id="projects" class="section" aria-labelledby="projects-title" hidden>
+          <section id="projects" class="section" aria-labelledby="projects-title">
             <div class="section-heading">
               <p class="eyebrow">Projects</p>
               <h2 id="projects-title">프로젝트</h2>
@@ -222,6 +231,7 @@
                   <li>모델 학습 결과와 성능 분석 경험</li>
                   <li>대회 환경에서의 실험 관리 경험</li>
                 </ul>
+                <button class="detail-button" type="button" data-detail="conservation">상세 보기</button>
               </article>
               <article class="project-card">
                 <div class="project-meta">Time Series · Machine Learning</div>
@@ -235,6 +245,7 @@
                   <li>예측 모델의 성능과 한계 분석</li>
                   <li>머신러닝을 활용한 데이터 예측 문제 탐색</li>
                 </ul>
+                <button class="detail-button" type="button" data-detail="stock-ai">상세 보기</button>
               </article>
               <article class="project-card">
                 <div class="project-meta">Security AI · Explainable AI</div>
@@ -248,11 +259,12 @@
                   <li>문서 내부 구조 기반 특징 설계</li>
                   <li>설명 가능한 보안 AI 연구 방향 탐색</li>
                 </ul>
+                <button class="detail-button" type="button" data-detail="malware-doc">상세 보기</button>
               </article>
             </div>
           </section>
 
-          <section id="skills" class="section" aria-labelledby="skills-title" hidden>
+          <section id="skills" class="section" aria-labelledby="skills-title">
             <div class="section-heading">
               <p class="eyebrow">Skills</p>
               <h2 id="skills-title">기술 스택</h2>
@@ -262,44 +274,59 @@
                 <h3>Programming</h3>
                 <p>Python <strong>Intermediate</strong></p>
                 <p>C/C++ <strong>Basic</strong></p>
+                <button class="detail-button" type="button" data-detail="programming">상세 보기</button>
               </article>
               <article>
                 <h3>AI / ML</h3>
                 <p>scikit-learn <strong>Intermediate</strong></p>
                 <p>PyTorch, PCA/LDA, Feature Selection <strong>Basic</strong></p>
                 <p>Model Evaluation <strong>Basic - Intermediate</strong></p>
+                <button class="detail-button" type="button" data-detail="ai-ml">상세 보기</button>
               </article>
               <article>
                 <h3>Data Analysis</h3>
                 <p>NumPy, pandas <strong>Basic</strong></p>
                 <p>matplotlib <strong>Basic - Intermediate</strong></p>
+                <button class="detail-button" type="button" data-detail="analysis-skill">상세 보기</button>
               </article>
               <article>
                 <h3>Web / Tools</h3>
                 <p>HTML, CSS, React <strong>Basic</strong></p>
                 <p>Git, GitHub, WSL/Ubuntu, Codex CLI <strong>Basic</strong></p>
                 <p>VS Code <strong>Intermediate</strong></p>
+                <button class="detail-button" type="button" data-detail="tools">상세 보기</button>
               </article>
-            </div>
-          </section>
-
-          <section id="contact" class="section contact-section" aria-labelledby="contact-title" hidden>
-            <div class="section-heading">
-              <p class="eyebrow">Contact</p>
-              <h2 id="contact-title">연락처</h2>
-            </div>
-            <div class="contact-card">
-              <p>
-                연구, 프로젝트 협업, 대학원 진학 관련 논의는 아래 연락처로
-                편하게 연락해 주세요.
-              </p>
-              <a href="mailto:yeomjaesun17430@gmail.com">yeomjaesun17430@gmail.com</a>
-              <span>Instagram · yeom_js__</span>
             </div>
           </section>
         </div>
       </div>
     </main>
+    <footer id="contact" class="site-footer section contact-section" aria-labelledby="contact-title">
+      <div class="footer-inner">
+        <div class="footer-heading">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">연락처</h2>
+          <p>
+            연구, 프로젝트 협업, 대학원 진학 관련 논의는 아래 연락처로
+            편하게 연락해 주세요.
+          </p>
+        </div>
+        <div class="footer-contact-grid">
+          <article>
+            <span>Email</span>
+            <a href="mailto:yeomjaesun17430@gmail.com">yeomjaesun17430@gmail.com</a>
+          </article>
+          <article>
+            <span>Instagram</span>
+            <strong>yeom_js__</strong>
+          </article>
+          <article class="footer-profile-cell">
+            <span>Profile</span>
+            <button class="detail-button detail-button-light" type="button" data-detail="contact">상세 보기</button>
+          </article>
+        </div>
+      </div>
+    </footer>
     <div
       class="section-modal"
       id="section-modal"
