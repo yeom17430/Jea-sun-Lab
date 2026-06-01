@@ -308,7 +308,6 @@ Skills
 * C / C++: Basic
 
 ## AI / Machine Learning
-
 * scikit-learn: Intermediate
 * PyTorch: Basic
 * PCA / LDA: Basic
