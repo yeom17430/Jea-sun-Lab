@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Yeom Jaesun Portfolio - AI researcher and graduate school applicant portfolio."
+      content="Yeom Jaesun Portfolio - AI Engineering Student and aspiring AI researcher."
     />
     <title>Yeom Jaesun Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -17,11 +17,11 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <!-- EXAMPLE: Reference portfolio style marker for easy Find search. -->
-    <header class="site-header" aria-label="Primary navigation">
-      <a class="brand" href="./index.html">Yeom Jaesun</a>
-      <nav class="nav-links" aria-label="Portfolio sections">
-        <a class="is-active" href="#about" data-section-target="about">Intro</a>
+    <!-- EXAMPLE: GitHub Pages portfolio rebuilt from structure.md. -->
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Go to top">Yeom Jaesun</a>
+      <nav class="nav-links" aria-label="Portfolio navigation">
+        <a href="#about" data-section-target="about">About</a>
         <a href="#research" data-section-target="research">Research</a>
         <a href="#education" data-section-target="education">Education</a>
         <a href="#experience" data-section-target="experience">Experience</a>
@@ -33,314 +33,291 @@
 
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-media" aria-hidden="true">
-          <img
-            src="./assets/research-hero.png"
-            alt=""
-            width="1536"
-            height="1024"
-          />
-        </div>
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
+        <div class="hero-copy">
           <p class="eyebrow">AI Researcher Portfolio</p>
-          <h1 id="hero-title">Jea sun's Lab</h1>
+          <h1 id="hero-title">Jaesun's Lab<br /><span>Yeom Jaesun</span></h1>
+          <p class="hero-title">AI Engineering Student | Aspiring AI Researcher</p>
           <p class="hero-summary">
-            의료 AI와 보안 AI를 함께 탐색하며, 석사과정 진학을 목표로
-            <span class="no-break">연구 역량과 구현 역량을</span> 쌓고 있는
-            인공지능공학 전공자입니다.
+            조선대학교 인공지능공학과에 재학 중이며, 의료 AI와 보안 AI 분야에
+            관심을 가지고 학습하고 있습니다. 머신러닝 기반 데이터 분석, 악성
+            문서 탐지, 설명 가능한 인공지능, 인체 구조 데이터 분석을 중심으로
+            연구 역량과 구현 역량을 쌓고 있습니다.
           </p>
-          <div class="assistant-prompt">
-            <span>Hi, I am Jaesun, an aspiring AI researcher focused on Medical AI and AI Security.</span>
-            <strong>Choose a topic below to learn more.</strong>
+          <div class="hero-tags" aria-label="Research keywords">
+            <span>Medical AI</span>
+            <span>Security AI</span>
+            <span>Explainable AI</span>
+            <span>Machine Learning</span>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View Projects</a>
+            <a class="button" href="#contact">Contact Me</a>
+            <a class="button" href="https://github.com/yeom17430/Jea_sun_Lab_Page" target="_blank" rel="noreferrer">GitHub</a>
           </div>
         </div>
+        <figure class="hero-media">
+          <img
+            src="./assets/portfolio-hero-v2.png"
+            alt="AI research desk with medical AI and security analytics screens"
+            width="1536"
+            height="864"
+          />
+        </figure>
       </section>
 
-      <section class="profile-strip" aria-label="Profile summary">
+      <section class="quick-facts" aria-label="Profile summary">
         <article>
           <span>University</span>
           <strong>Chosun University</strong>
-          <p>Department of Artificial Intelligence Engineering</p>
+          <p>Artificial Intelligence Engineering</p>
         </article>
         <article>
-          <span>Academic Score</span>
+          <span>Admission</span>
+          <strong>2023</strong>
+          <p>AI Engineering / Machine Learning / Data Analysis</p>
+        </article>
+        <article>
+          <span>GPA</span>
           <strong>4.097 / 4.5</strong>
-          <p>Research-oriented coursework and AI projects</p>
-        </article>
-        <article>
-          <span>Current Track</span>
-          <strong>Graduate School Preparation</strong>
-          <p>Medical AI, Security AI, Explainable AI</p>
+          <p>Graduate school preparation track</p>
         </article>
       </section>
 
-      <div class="page-grid">
-        <aside class="sidebar" aria-label="Quick profile">
-          <section class="identity-card">
-            <div class="avatar" aria-hidden="true">YJ</div>
-            <h2>염재선</h2>
-            <p>AI Engineering Student</p>
-            <dl>
-              <div>
-                <dt>Email</dt>
-                <dd>
-                  <a href="mailto:yeomjaesun17430@gmail.com">yeomjaesun17430@gmail.com</a>
-                </dd>
-              </div>
-              <div>
-                <dt>Instagram</dt>
-                <dd>yeom_js__</dd>
-              </div>
-              <div>
-                <dt>Admission</dt>
-                <dd>2023, Chosun University</dd>
-              </div>
-            </dl>
-          </section>
-        </aside>
-
-        <div class="content-flow">
-          <section id="about" class="section" aria-labelledby="about-title">
-            <div class="section-heading">
-              <p class="eyebrow">About Me</p>
-              <h2 id="about-title">AI 연구자로 성장하는 과정</h2>
-            </div>
-            <div class="prose-card">
-              <p>
-                조선대학교 인공지능공학과에서 학습하며 Computer Vision,
-                Machine Learning, Data Analysis를 중심으로 연구와 개발 경험을
-                쌓고 있습니다. 현재는 의료 관련 AI 분야에 관심을 두고 있으며,
-                골격과 근육 등 인체 구조 데이터를 분석하는 모델과 보안 AI
-                분야를 함께 탐색하고 있습니다.
-              </p>
-              <p>
-                향후 인공지능 분야 석사학위 진학을 목표로 하며, 단순한 모델
-                구현을 넘어 모델의 판단 근거와 한계를 해석할 수 있는 연구자로
-                성장하는 것을 지향합니다.
-              </p>
-              <button class="detail-button" type="button" data-detail="about">상세 보기</button>
-            </div>
-          </section>
-
-          <section id="research" class="section" aria-labelledby="research-title">
-            <div class="section-heading">
-              <p class="eyebrow">Research Interests</p>
-              <h2 id="research-title">관심 연구 주제</h2>
-            </div>
-            <div class="interest-grid">
-              <article>
-                <h3>Medical AI</h3>
-                <p>골격 및 근육 관련 데이터를 활용한 인체 구조 분석</p>
-                <button class="detail-button" type="button" data-detail="medical-ai">상세 보기</button>
-              </article>
-              <article>
-                <h3>Security AI</h3>
-                <p>악성 문서 탐지와 보안 위협 판단 자동화</p>
-                <button class="detail-button" type="button" data-detail="security-ai">상세 보기</button>
-              </article>
-              <article>
-                <h3>Data Analysis</h3>
-                <p>머신러닝 기반 데이터 분석과 예측 모델 평가</p>
-                <button class="detail-button" type="button" data-detail="data-analysis">상세 보기</button>
-              </article>
-              <article>
-                <h3>Explainable AI</h3>
-                <p>예측 결과와 함께 판단 근거를 제시하는 AI 모델</p>
-                <button class="detail-button" type="button" data-detail="explainable-ai">상세 보기</button>
-              </article>
-            </div>
-          </section>
-
-          <section id="education" class="section" aria-labelledby="education-title">
-            <div class="section-heading">
-              <p class="eyebrow">Education</p>
-              <h2 id="education-title">학력</h2>
-            </div>
-            <article class="timeline-card">
-              <div class="timeline-date">2023 - Present</div>
-              <div>
-                <h3>Chosun University</h3>
-                <p>Department of Artificial Intelligence Engineering</p>
-                <ul>
-                  <li>GPA: 4.097 / 4.5</li>
-                  <li>Relevant Focus: Machine Learning, Data Structures, AI Modeling</li>
-                </ul>
-                <button class="detail-button" type="button" data-detail="education">상세 보기</button>
-              </div>
-            </article>
-          </section>
-
-          <section id="experience" class="section" aria-labelledby="experience-title">
-            <div class="section-heading">
-              <p class="eyebrow">Experience</p>
-              <h2 id="experience-title">연구 및 활동 경험</h2>
-            </div>
-            <div class="timeline-list">
-              <article class="timeline-card">
-                <div class="timeline-date">2023</div>
-                <div>
-                  <h3>Sensor Fusion AI Lab Undergraduate Researcher</h3>
-                  <p>
-                    조선대학교 인공지능공학과 Sensor Fusion AI 연구실 학부
-                    연구생으로 참여하며 AI 연구 환경과 실험 과정을 경험했습니다.
-                  </p>
-                  <button class="detail-button" type="button" data-detail="lab">상세 보기</button>
-                </div>
-              </article>
-              <article class="timeline-card">
-                <div class="timeline-date">Competition</div>
-                <div>
-                  <h3>DrivenData Conser-vision</h3>
-                  <p>
-                    EfficientNet-B0 기반 이미지 분류 모델을 사용해 해외 AI
-                    경진대회에 참여했습니다.
-                  </p>
-                  <button class="detail-button" type="button" data-detail="competition">상세 보기</button>
-                </div>
-              </article>
-              <article class="timeline-card">
-                <div class="timeline-date">Lecture</div>
-                <div>
-                  <h3>AI·Software Career Lecture</h3>
-                  <p>
-                    전남고등학교 후배들을 대상으로 AI·소프트웨어 분야 진로
-                    탐색 강연을 진행했습니다.
-                  </p>
-                  <button class="detail-button" type="button" data-detail="lecture">상세 보기</button>
-                </div>
-              </article>
-            </div>
-          </section>
-
-          <section id="projects" class="section" aria-labelledby="projects-title">
-            <div class="section-heading">
-              <p class="eyebrow">Projects</p>
-              <h2 id="projects-title">프로젝트</h2>
-            </div>
-            <div class="project-grid">
-              <article class="project-card">
-                <div class="project-meta">Computer Vision · EfficientNet-B0</div>
-                <h3>DrivenData Conser-vision 이미지 분류 프로젝트</h3>
-                <p>
-                  해외 AI 경진대회에서 EfficientNet-B0 모델을 활용해 이미지
-                  분류 문제를 수행했습니다.
-                </p>
-                <ul>
-                  <li>데이터 전처리와 학습 파이프라인 구성</li>
-                  <li>모델 학습 결과와 성능 분석 경험</li>
-                  <li>대회 환경에서의 실험 관리 경험</li>
-                </ul>
-                <button class="detail-button" type="button" data-detail="conservation">상세 보기</button>
-              </article>
-              <article class="project-card">
-                <div class="project-meta">Time Series · Machine Learning</div>
-                <h3>기술지표 기반 주식 가격 예측 AI 모델</h3>
-                <p>
-                  주가 데이터와 기술지표를 활용해 가격 예측 및 방향성 분석을
-                  수행했습니다.
-                </p>
-                <ul>
-                  <li>금융 데이터 기반 특성 구성</li>
-                  <li>예측 모델의 성능과 한계 분석</li>
-                  <li>머신러닝을 활용한 데이터 예측 문제 탐색</li>
-                </ul>
-                <button class="detail-button" type="button" data-detail="stock-ai">상세 보기</button>
-              </article>
-              <article class="project-card">
-                <div class="project-meta">Security AI · Explainable AI</div>
-                <h3>AI 기반 악성 문서 탐지 모델 설계</h3>
-                <p>
-                  문서 콘텐츠, 구조, 객체 관계, 메타데이터를 통합해 악성 여부를
-                  판단하는 보안 AI 모델을 구상했습니다.
-                </p>
-                <ul>
-                  <li>악성 판단 확률과 판단 근거 동시 제시 목표</li>
-                  <li>문서 내부 구조 기반 특징 설계</li>
-                  <li>설명 가능한 보안 AI 연구 방향 탐색</li>
-                </ul>
-                <button class="detail-button" type="button" data-detail="malware-doc">상세 보기</button>
-              </article>
-            </div>
-          </section>
-
-          <section id="skills" class="section" aria-labelledby="skills-title">
-            <div class="section-heading">
-              <p class="eyebrow">Skills</p>
-              <h2 id="skills-title">기술 스택</h2>
-            </div>
-            <div class="skill-groups">
-              <article>
-                <h3>Programming</h3>
-                <p>Python <strong>Intermediate</strong></p>
-                <p>C/C++ <strong>Basic</strong></p>
-                <button class="detail-button" type="button" data-detail="programming">상세 보기</button>
-              </article>
-              <article>
-                <h3>AI / ML</h3>
-                <p>scikit-learn <strong>Intermediate</strong></p>
-                <p>PyTorch, PCA/LDA, Feature Selection <strong>Basic</strong></p>
-                <p>Model Evaluation <strong>Basic - Intermediate</strong></p>
-                <button class="detail-button" type="button" data-detail="ai-ml">상세 보기</button>
-              </article>
-              <article>
-                <h3>Data Analysis</h3>
-                <p>NumPy, pandas <strong>Basic</strong></p>
-                <p>matplotlib <strong>Basic - Intermediate</strong></p>
-                <button class="detail-button" type="button" data-detail="analysis-skill">상세 보기</button>
-              </article>
-              <article>
-                <h3>Web / Tools</h3>
-                <p>HTML, CSS, React <strong>Basic</strong></p>
-                <p>Git, GitHub, WSL/Ubuntu, Codex CLI <strong>Basic</strong></p>
-                <p>VS Code <strong>Intermediate</strong></p>
-                <button class="detail-button" type="button" data-detail="tools">상세 보기</button>
-              </article>
-            </div>
-          </section>
+      <section id="about" class="section two-column" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow">About Me</p>
+          <h2 id="about-title">AI를 실제 문제 해결 도구로 다루는 연구자 지망생</h2>
         </div>
-      </div>
-    </main>
-    <footer id="contact" class="site-footer section contact-section" aria-labelledby="contact-title">
-      <div class="footer-inner">
-        <div class="footer-heading">
-          <p class="eyebrow">Contact</p>
-          <h2 id="contact-title">연락처</h2>
+        <div class="content-card">
           <p>
-            연구, 프로젝트 협업, 대학원 진학 관련 논의는 아래 연락처로
-            편하게 연락해 주세요.
+            저는 조선대학교 인공지능공학과에 재학 중인 염재선입니다.
+            인공지능 기술을 단순히 모델을 구현하는 수준에서 끝내는 것이
+            아니라, 실제 문제를 분석하고 해결하는 도구로 활용하는 것에 관심이
+            있습니다.
+          </p>
+          <p>
+            현재는 의료 AI와 보안 AI 분야를 중심으로 학습하고 있습니다. 특히
+            골격, 근육 등 인체 구조 데이터를 분석하는 의료 인공지능과 악성
+            문서 탐지 및 설명 가능한 보안 AI 모델에 관심이 있습니다.
+          </p>
+          <p>
+            앞으로는 인공지능 분야 석사과정에 진학하여 하나의 연구 주제를 깊게
+            탐구하고, 실질적인 문제 해결에 기여할 수 있는 AI 연구자이자
+            개발자로 성장하는 것을 목표로 하고 있습니다.
           </p>
         </div>
-        <div class="footer-contact-grid">
+        <aside class="profile-card" aria-label="Profile info">
+          <div class="avatar">YJ</div>
+          <dl>
+            <div><dt>Name</dt><dd>염재선 / Yeom Jaesun</dd></div>
+            <div><dt>University</dt><dd>Chosun University</dd></div>
+            <div><dt>Major</dt><dd>Artificial Intelligence Engineering</dd></div>
+            <div><dt>Admission Year</dt><dd>2023</dd></div>
+            <div><dt>GPA</dt><dd>4.097 / 4.5</dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:yeomjaesun17430@gmail.com">yeomjaesun17430@gmail.com</a></dd></div>
+            <div><dt>Instagram</dt><dd>yeom_js__</dd></div>
+          </dl>
+        </aside>
+      </section>
+
+      <section id="research" class="section" aria-labelledby="research-title">
+        <div class="section-heading">
+          <p class="eyebrow">Research Interests</p>
+          <h2 id="research-title">관심 연구 분야</h2>
+        </div>
+        <div class="card-grid four">
+          <article class="topic-card">
+            <span>01</span>
+            <h3>Medical AI</h3>
+            <p>골격, 근육, 신체 구조와 관련된 데이터를 분석하여 의료적 판단을 보조하는 인공지능 기술에 관심이 있습니다.</p>
+          </article>
+          <article class="topic-card">
+            <span>02</span>
+            <h3>Security AI</h3>
+            <p>악성 문서 탐지, 악성코드 분석, 보안 데이터 기반 이상 탐지 모델에 관심이 있습니다.</p>
+          </article>
+          <article class="topic-card">
+            <span>03</span>
+            <h3>Explainable AI</h3>
+            <p>AI 모델의 예측 결과를 사람이 이해할 수 있도록 설명하는 기술에 관심이 있습니다.</p>
+          </article>
+          <article class="topic-card">
+            <span>04</span>
+            <h3>ML-based Data Analysis</h3>
+            <p>데이터 전처리, 특징 선택, 모델 학습, 성능 평가 과정을 중요하게 생각합니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="education" class="section split-section" aria-labelledby="education-title">
+        <div class="section-heading">
+          <p class="eyebrow">Education</p>
+          <h2 id="education-title">학력과 주요 수강 과목</h2>
+        </div>
+        <article class="content-card">
+          <span class="meta">2023 - Present</span>
+          <h3>Chosun University</h3>
+          <p>Department of Artificial Intelligence Engineering</p>
+          <ul class="detail-list">
+            <li>GPA: 4.097 / 4.5</li>
+            <li>Academic Track: AI Engineering / Machine Learning / Data Analysis</li>
+          </ul>
+        </article>
+        <div class="tag-panel" aria-label="Relevant coursework">
+          <span>Machine Learning</span>
+          <span>Deep Learning</span>
+          <span>Data Structures</span>
+          <span>Web Programming</span>
+          <span>Database</span>
+          <span>Python Programming</span>
+          <span>C / C++ Programming</span>
+          <span>Artificial Intelligence</span>
+          <span>Data Analysis</span>
+        </div>
+      </section>
+
+      <section id="experience" class="section" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2 id="experience-title">연구 및 활동 경험</h2>
+        </div>
+        <div class="timeline">
           <article>
-            <span>Email</span>
-            <a href="mailto:yeomjaesun17430@gmail.com">yeomjaesun17430@gmail.com</a>
+            <span class="meta">2023</span>
+            <h3>Undergraduate Research Student</h3>
+            <p>Sensor Fusion AI Lab, Department of Artificial Intelligence Engineering, Chosun University에서 학부 연구생으로 활동하며 인공지능 연구 분야에 대한 기초 경험을 쌓았습니다.</p>
           </article>
           <article>
-            <span>Instagram</span>
-            <strong>yeom_js__</strong>
+            <span class="meta">Competition</span>
+            <h3>DrivenData Conser-vision AI Competition Participant</h3>
+            <p>EfficientNet-B0 기반 이미지 분류 모델을 학습하고 성능을 분석했습니다.</p>
+            <div class="mini-tags"><span>Computer Vision</span><span>EfficientNet-B0</span><span>Image Classification</span></div>
           </article>
-          <article class="footer-profile-cell">
-            <span>Profile</span>
-            <button class="detail-button detail-button-light" type="button" data-detail="contact">상세 보기</button>
+          <article>
+            <span class="meta">Lecture</span>
+            <h3>AI / Software Career Lecture</h3>
+            <p>전남고등학교 후배들을 대상으로 AI·소프트웨어 분야 진로 탐색 강연을 진행했습니다.</p>
+            <div class="mini-tags"><span>AI Education</span><span>Career Mentoring</span><span>Software</span></div>
           </article>
+          <article>
+            <span class="meta">Project</span>
+            <h3>Stock Price Prediction Model Development</h3>
+            <p>기술지표 기반 주식 가격 예측 AI 모델을 개발하고, 예측 성능과 한계를 분석했습니다.</p>
+            <div class="mini-tags"><span>Financial Data Analysis</span><span>Technical Indicators</span><span>Machine Learning</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2 id="projects-title">프로젝트</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <span class="meta">Python · PyTorch · EfficientNet-B0</span>
+            <h3>DrivenData Conser-vision Image Classification Project</h3>
+            <p><strong>Summary</strong> EfficientNet-B0 모델을 활용하여 이미지 분류 문제를 해결한 해외 AI 경진대회 참여 프로젝트입니다.</p>
+            <p><strong>Role</strong> 데이터 전처리, 모델 학습, 성능 분석 수행</p>
+            <ul class="detail-list">
+              <li>EfficientNet-B0 기반 이미지 분류 모델 학습</li>
+              <li>이미지 데이터 전처리 및 학습 파이프라인 구성</li>
+              <li>모델 성능 분석 및 개선 방향 검토</li>
+            </ul>
+            <p><strong>Results</strong> 실제 경진대회 데이터에 모델을 적용하는 과정을 학습했습니다.</p>
+          </article>
+          <article class="project-card">
+            <span class="meta">Python · scikit-learn · pandas</span>
+            <h3>Technical Indicator-based Stock Price Prediction Model</h3>
+            <p><strong>Summary</strong> 주가 데이터와 기술지표를 활용하여 가격 예측 및 방향성 분석을 수행한 머신러닝 프로젝트입니다.</p>
+            <p><strong>Role</strong> 데이터 수집 및 전처리, 기술지표 생성, 모델 학습, 성능 분석 수행</p>
+            <ul class="detail-list">
+              <li>주가 데이터 기반 기술지표 생성</li>
+              <li>머신러닝 모델을 활용한 가격 예측 및 방향성 분석</li>
+              <li>예측 모델의 성능과 한계 분석</li>
+            </ul>
+            <p><strong>Results</strong> 금융 데이터는 예측 정확도뿐만 아니라 모델의 한계와 해석이 중요하다는 점을 학습했습니다.</p>
+          </article>
+          <article class="project-card featured">
+            <span class="meta">Security AI · PDF Feature Extraction · Explainable AI</span>
+            <h3>AI-based Malicious PDF Document Detection Model</h3>
+            <p><strong>Summary</strong> PDF 문서의 구조적 특징과 메타데이터를 기반으로 악성 문서 여부를 판단하는 보안 AI 모델을 설계하고 구현한 프로젝트입니다.</p>
+            <p><strong>Dataset</strong> [DATASET_NAME] 데이터셋을 활용하여 정상 PDF와 악성 PDF 문서를 분류하는 이진 분류 실험을 수행했습니다.</p>
+            <p><strong>Role</strong> 데이터 전처리, 특징 추출, 모델 학습, 성능 평가 수행</p>
+            <ul class="detail-list">
+              <li>정상 PDF와 악성 PDF 문서를 구분하는 이진 분류 모델 구현</li>
+              <li>PDF 문서의 구조적 특징 및 메타데이터 기반 특징 추출</li>
+              <li>악성 여부 판단 확률과 판단 근거를 제시하는 설명 가능한 보안 AI 모델로 확장 가능성 검토</li>
+            </ul>
+            <p><strong>Results</strong> 실험 결과 약 99.6%의 높은 분류 성능을 달성했습니다.</p>
+            <p><strong>Future Direction</strong> 악성 판단 확률과 판단 근거를 함께 제시하는 설명 가능한 보안 AI 모델로 확장하는 것을 목표로 합니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2 id="skills-title">기술 스택</h2>
+        </div>
+        <div class="skills-grid">
+          <article><h3>Programming Languages</h3><p>Python <strong>Intermediate</strong></p><p>C / C++ <strong>Basic</strong></p></article>
+          <article><h3>AI / Machine Learning</h3><p>scikit-learn <strong>Intermediate</strong></p><p>PyTorch, PCA / LDA, Feature Selection <strong>Basic</strong></p><p>Model Evaluation <strong>Basic to Intermediate</strong></p></article>
+          <article><h3>Data Analysis / Visualization</h3><p>NumPy, pandas <strong>Basic</strong></p><p>matplotlib <strong>Basic to Intermediate</strong></p></article>
+          <article><h3>Web Development</h3><p>HTML, CSS, React <strong>Basic</strong></p></article>
+          <article><h3>Development Tools</h3><p>Git, GitHub, WSL / Ubuntu, Codex CLI <strong>Basic</strong></p><p>VS Code <strong>Intermediate</strong></p></article>
+          <article><h3>Database</h3><p>MySQL <strong>Basic</strong></p><p>SQLite <strong>Basic</strong></p></article>
+        </div>
+      </section>
+
+      <section class="section career-section" aria-labelledby="career-title">
+        <div class="section-heading">
+          <p class="eyebrow">Career Goal</p>
+          <h2 id="career-title">향후 목표</h2>
+        </div>
+        <div class="content-card">
+          <p>
+            저는 향후 인공지능 분야 석사과정 진학을 희망하고 있습니다. 현재는
+            의료 관련 AI 분야에 특히 관심을 가지고 있으며, 골격과 근육 등 인체
+            구조 데이터를 분석하는 의료 AI를 중점적으로 탐색하고 있습니다.
+          </p>
+          <p>
+            동시에 보안 AI 분야에도 관심을 가지고 있으며, 악성 문서 탐지와
+            설명 가능한 인공지능을 결합한 연구 방향에도 흥미를 느끼고 있습니다.
+            장기적으로는 사회적으로 중요한 문제를 해결할 수 있는 인공지능
+            연구자이자 개발자로 성장하는 것을 목표로 합니다.
+          </p>
+        </div>
+        <div class="goal-list">
+          <span>Graduate School in Artificial Intelligence</span>
+          <span>Medical AI Research</span>
+          <span>Security AI Research</span>
+          <span>Explainable AI</span>
+          <span>AI Engineer / AI Researcher</span>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="site-footer" aria-labelledby="contact-title">
+      <div class="footer-inner">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Contact</h2>
+          <p>AI, 머신러닝, 의료 AI, 보안 AI, 데이터 분석 관련 프로젝트와 연구 경험을 계속 확장하고 있습니다.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:yeomjaesun17430@gmail.com">Send Email</a>
+          <a class="button" href="https://github.com/yeom17430/Jea_sun_Lab_Page" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="button" href="./resume.pdf">Download Resume</a>
+        </div>
+        <div class="contact-grid">
+          <article><span>Email</span><a href="mailto:yeomjaesun17430@gmail.com">yeomjaesun17430@gmail.com</a></article>
+          <article><span>Instagram</span><strong>yeom_js__</strong></article>
+          <article><span>GitHub</span><a href="https://github.com/yeom17430/Jea_sun_Lab_Page" target="_blank" rel="noreferrer">github.com/yeom17430/Jea_sun_Lab_Page</a></article>
         </div>
       </div>
     </footer>
-    <div
-      class="section-modal"
-      id="section-modal"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="modal-title"
-      hidden
-    >
-      <button class="modal-backdrop" type="button" data-modal-close aria-label="Close overlay"></button>
-      <article class="modal-panel">
-        <button class="modal-close" type="button" data-modal-close aria-label="Close overlay">Close</button>
-        <div id="modal-content"></div>
-      </article>
-    </div>
+
     <script src="./script.js"></script>
   </body>
 </html>
